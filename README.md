@@ -1,6 +1,6 @@
 # NidarShop Landing Page
 
-Landing page profesional untuk toko game NidarShop di Itemku.
+Landing page profesional toko nidarshop di Itemku.
 
 ## Stack
 - **React 18** + **Vite 5**
@@ -11,16 +11,29 @@ Landing page profesional untuk toko game NidarShop di Itemku.
 
 ## Struktur File
 ```
-NidarShop/
+nidarshop/
+NIDARSHOP/
+├── node_modules/
+├── public/                 
+│   └── images/             
+│       ├── dm-ml.png     
+│       └── logo-akun.png
+│       ├──logo-epep.png     
+│       └── logo-genshin.png
+│       ├── logo-joki.png     
+│       └── logo-limited.png
+│       ├──logo-ml.png     
+│       └── logo-roblox.png
+│       ├── logo-robux.png     
+│       └── logo-time.png
+│       ├──logo-valo.png     
+│       └── nidarshop.png
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── style.css
 ├── index.html
-├── package.json
-├── vite.config.js
-├── tailwind.config.js
-├── postcss.config.js
-└── src/
-    ├── main.jsx
-    ├── index.css
-    └── App.jsx          ← Semua komponen & data di sini
+└── ...
 ```
 
 ## Setup & Jalankan
@@ -45,18 +58,6 @@ const ROBLOX_PRODUCTS = [ ... ]   // Produk Roblox
 const ML_PRODUCTS = [ ... ]       // Mobile Legends
 const OTHER_GAMES = [ ... ]       // Game lain (placeholder)
 ```
-
-Cukup edit nilai di dalam array untuk mengubah nama produk, deskripsi, harga, badge, dll.
-
-## Kustomisasi Link Itemku
-
-Cari semua `href: "https://itemku.com"` di `App.jsx` dan ganti dengan link toko Itemku kamu yang sebenarnya.
-
-## Kustomisasi Kontak
-
-Di komponen `Footer`, cari dan ganti:
-- `https://wa.me/62xxx` → nomor WhatsApp kamu
-- `@nidarshop` → username Instagram kamu
 
 ## Fitur
 - ✅ Navbar sticky dengan glassmorphism effect
